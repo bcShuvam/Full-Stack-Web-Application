@@ -12,7 +12,7 @@ class Student extends Model
         'email',
         'phone',
         'address',
-        'date_od_birth',
+        'date_of_birth',
     ];
 
      protected function casts(): array
